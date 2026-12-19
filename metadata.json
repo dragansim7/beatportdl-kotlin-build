@@ -1,0 +1,6 @@
+{
+  "name": "BeatportDL",
+  "description": "Minimalist dark-themed Beatport and Beatsource track downloader using encrypted Keystore credentials and MediaStore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
